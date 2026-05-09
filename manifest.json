@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Yeer 的网络规则引擎",
+  "version": "2.0",
+  "description": "自定义修改请求头与重定向工具",
+  "permissions": [
+    "declarativeNetRequest",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
