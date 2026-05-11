@@ -4,10 +4,10 @@
 ![Manifest](https://img.shields.io/badge/Chrome-Manifest_V3-green.svg)
 ![License](https://img.shields.io/badge/license-MIT-orange.svg)
 
-这是一个基于 **Chrome Manifest V3** 开发的轻量级网络请求拦截工具。它可以让你像“瑞士军刀”一样灵活地操控浏览器的网络请求，支持动态注入请求头（Header）和网页重定向（Redirect）。
+>这是一个基于 **Chrome Manifest V3** 开发的轻量级网络请求拦截工具。它可以让你像“瑞士军刀”一样灵活地操控浏览器的网络请求，支持动态注入请求头（Header）和网页重定向（Redirect）。
 
 特别适用于自建服务（如 n8n, GCP 中枢, Cloudflare Workers）的无感鉴权和自动化访问。
-
+>
 ---
 
 ## ✨ 核心特性
